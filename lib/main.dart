@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'core/theme/app_theme.dart';
 import 'ui/screens/login_screen.dart';
 
 void main() {
@@ -11,14 +12,10 @@ class BatoiLogicApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO: (T3) Extraer ThemeData a lib/core/theme/app_theme.dart con la paleta oficial
     return MaterialApp(
       title: 'BatoiLOGIC Reparto',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF0A1E2E)),
-        useMaterial3: true,
-      ),
+      theme: AppTheme.lightTheme,
       home: const LoginScreen(),
     );
   }
