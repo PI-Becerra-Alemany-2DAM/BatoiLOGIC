@@ -3,18 +3,18 @@ import '../models/repartidor.dart';
 import '../models/ruta.dart';
 
 class MockRepartoRepository {
-  // Usuarios de prueba estáticos (Pantalla 6 del mockup)
+  // Usuarios de prueba estáticos
   static const List<Repartidor> _repartidores = [
     Repartidor(
-      id: 'REP-042',
+      id: 'REP-001',
       password: '1234',
-      nombre: 'Jordi Vidal',
+      nombre: 'Adrián Becerra',
       camionMatricula: 'TR-07 · 8154 LRP',
     ),
     Repartidor(
-      id: 'REP-015',
+      id: 'REP-002',
       password: '1234',
-      nombre: 'Ana Martí',
+      nombre: 'Jose Juan Alemany',
       camionMatricula: 'TR-12 · 2471 MBC',
     ),
   ];
@@ -45,7 +45,7 @@ class MockRepartoRepository {
       pedidos: const [
         Pedido(
           codigo: '#BL-10482',
-          cliente: 'Lucía Ferri',
+          cliente: 'Abdul Rehman',
           direccion: 'C/ Sant Nicolau, 18 · 2.º B',
           horaEstimada: '11:20',
           estado: EstadoPedido.siguiente,
@@ -53,28 +53,28 @@ class MockRepartoRepository {
         ),
         Pedido(
           codigo: '#BL-10477',
-          cliente: 'Marc Gisbert',
+          cliente: 'Iñaki Roselló',
           direccion: 'C/ Sant Llorenç, 7 · Bajo',
           horaEstimada: '11:35',
           estado: EstadoPedido.pendiente,
         ),
         Pedido(
           codigo: '#BL-10479',
-          cliente: 'Elena Rico',
+          cliente: 'Kike Navarro',
           direccion: 'Av. País Valencià, 42 · 4.º A',
           horaEstimada: '11:50',
           estado: EstadoPedido.pendiente,
         ),
         Pedido(
           codigo: '#BL-10478',
-          cliente: 'Joan Bernat',
+          cliente: 'Guillem Ordiñana',
           direccion: 'Pl. d’Espanya, 3 · 1.º',
           horaEstimada: '12:05',
           estado: EstadoPedido.pendiente,
         ),
         Pedido(
           codigo: '#BL-10481',
-          cliente: 'Núria Pascual',
+          cliente: 'Pablo Samuel',
           direccion: 'C/ Alameda Camilo Sesto, 14',
           horaEstimada: '12:25',
           estado: EstadoPedido.pendiente,
