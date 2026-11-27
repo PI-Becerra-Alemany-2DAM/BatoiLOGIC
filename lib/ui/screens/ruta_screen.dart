@@ -28,6 +28,13 @@ class _RutaScreenState extends State<RutaScreen> {
   void initState() {
     super.initState();
     _rutaDelDia = _repository.obtenerRutaDelDia(widget.repartidor.id);
+    debugPrint('[RutaScreen] initState -> Ruta cargada: ${_rutaDelDia.codigo}');
+  }
+
+  @override
+  void dispose() {
+    debugPrint('[RutaScreen] dispose -> Liberando recursos de pantalla de ruta');
+    super.dispose();
   }
 
   void _mostrarAvisoSimulado(String titulo, String mensaje) {

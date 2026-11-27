@@ -3,7 +3,6 @@ import '../../core/constants/app_colors.dart';
 import '../../logic/controllers/login_controller.dart';
 import 'ruta_screen.dart';
 
-// TODO: (T8) Añadir WidgetsBindingObserver para gestionar el ciclo de vida global de la app
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
 
@@ -66,7 +65,7 @@ class _LoginScreenState extends State<LoginScreen> {
         title: const Text('Soporte de acceso'),
         content: const Text(
           'Credenciales de prueba (1ª Evaluación):\n\n'
-              '• ID empleado: REP-042\n'
+              '• ID empleado: REP-001 o REP-002\n'
               '• Contraseña: 1234\n\n'
               'En caso de bloqueo en ruta, contacta con el centro logístico de Batoi.',
         ),
