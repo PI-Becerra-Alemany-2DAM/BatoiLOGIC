@@ -23,8 +23,8 @@ class _LoginScreenState extends State<LoginScreen> {
   @override
   void initState() {
     super.initState();
-    // Pre-rellenamos REP-042 como sugiere el mockup para agilizar pruebas en exteriores/AVD
-    _idController = TextEditingController(text: 'REP-042');
+    // Pre-rellenamos REP-001 (Adrián Becerra) para agilizar pruebas en exteriores/AVD
+    _idController = TextEditingController(text: 'REP-001');
     _passwordController = TextEditingController();
   }
 
@@ -208,7 +208,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       textCapitalization: TextCapitalization.characters,
                       textInputAction: TextInputAction.next,
                       decoration: const InputDecoration(
-                        hintText: 'REP-042',
+                        hintText: 'REP-001',
                         prefixIcon: Icon(
                           Icons.badge_outlined,
                           color: AppColors.textSecondary,
